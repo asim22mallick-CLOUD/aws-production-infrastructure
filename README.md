@@ -6,7 +6,7 @@ Designed and deployed a production-style AWS infrastructure from scratch, focusi
 
 ## Architecture
 
-Architecture diagram will be added here.
+![AWS Architecture Diagram](architecture-diagram.png)
 
 ## AWS Services
 
